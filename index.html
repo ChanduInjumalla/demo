@@ -3,59 +3,163 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Team Demo Website | Git Workflow</title>
+  <title>NovaCraft Studio | Web &amp; Cloud Engineering</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Header / Navbar -->
   <header class="navbar">
     <div class="container nav-content">
-      <a href="#home" class="logo">Team<span>Demo</span></a>
-      <nav class="nav-links">
+      <a href="#home" class="logo">
+        <span class="logo-mark" aria-hidden="true">N</span>
+        Nova<span>Craft</span>
+      </a>
+
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="nav-links" class="nav-links">
         <a href="#home">Home</a>
-        <a href="#overview">Overview</a>
+        <a href="#about">About</a>
         <a href="#services">Services</a>
-        <a href="#projects">Projects</a>
+        <a href="#projects">Work</a>
         <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-sm btn-primary nav-cta">Book a Call</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- MAIN SECTION (Built on main branch) -->
+    <!-- Hero Section -->
     <section id="home" class="hero">
-      <div class="container hero-content">
-        <span class="badge">Git Collaboration Demo</span>
-        <h1>Building Together with Git &amp; GitHub</h1>
-        <p>
-          This is our main website foundation. Each teammate works on their own
-          branch and contributes a dedicated section to bring the site together.
-        </p>
-        <div class="hero-actions">
-          <a href="#overview" class="btn btn-primary">Explore Main Section</a>
-          <button id="branch-info-btn" class="btn btn-secondary">Show Git Tip</button>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">Digital Product &amp; Engineering Studio</span>
+          <h1>We build fast, scalable web apps for modern teams.</h1>
+          <p class="hero-subtitle">
+            From early-stage MVPs to enterprise dashboards, NovaCraft designs,
+            engineers, and ships reliable software that users love.
+          </p>
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary">Explore Our Process</a>
+            <a href="#contact" class="btn btn-secondary">Request a Quote</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <strong>45+</strong>
+              <span>Products Launched</span>
+            </div>
+            <div class="stat">
+              <strong>99.9%</strong>
+              <span>Uptime SLA</span>
+            </div>
+            <div class="stat">
+              <strong>14 Days</strong>
+              <span>Avg. MVP Kickoff</span>
+            </div>
+          </div>
         </div>
-        <p id="git-tip" class="git-tip hidden"></p>
+
+        <div class="hero-card" aria-label="Live studio metrics preview">
+          <div class="hero-card-header">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <span class="card-tag">Production Status</span>
+          </div>
+          <div class="hero-card-body">
+            <div class="metric-row">
+              <span>API Response Time</span>
+              <strong class="text-green">42 ms</strong>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 92%"></div></div>
+
+            <div class="metric-row">
+              <span>Lighthouse Performance</span>
+              <strong class="text-accent">98 / 100</strong>
+            </div>
+            <div class="progress-bar"><div class="progress-fill accent" style="width: 98%"></div></div>
+
+            <div class="metric-row">
+              <span>Weekly Deployments</span>
+              <strong>28 releases</strong>
+            </div>
+            <div class="stack-pills">
+              <span>TypeScript</span>
+              <span>React</span>
+              <span>Node.js</span>
+              <span>PostgreSQL</span>
+              <span>AWS</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="overview" class="section overview-section">
+    <!-- Trusted By Strip -->
+    <section class="clients-strip" aria-label="Trusted companies">
+      <div class="container clients-inner">
+        <span class="clients-label">Trusted by engineering teams at</span>
+        <div class="client-logos">
+          <span>FinFlow</span>
+          <span>CloudGrid</span>
+          <span>MedSync</span>
+          <span>RetailOS</span>
+          <span>EduSpark</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Interactive Process Section (Main Branch) -->
+    <section id="about" class="section about-section">
       <div class="container">
-        <h2>Main Section: How Our Workflow Works</h2>
-        <p class="section-subtitle">
-          Core layout and navigation live on the <code>main</code> branch.
-        </p>
-        <div class="cards-grid">
+        <div class="section-header">
+          <span class="section-kicker">How We Work</span>
+          <h2>End-to-End Product Delivery</h2>
+          <p class="section-subtitle">
+            Every engagement follows a transparent, milestone-driven workflow so you always know what is shipping next.
+          </p>
+        </div>
+
+        <div class="process-tabs" role="tablist" aria-label="Delivery phases">
+          <button class="tab-btn active" data-tab="discover" role="tab" aria-selected="true">01. Discovery</button>
+          <button class="tab-btn" data-tab="build" role="tab" aria-selected="false">02. Engineering</button>
+          <button class="tab-btn" data-tab="launch" role="tab" aria-selected="false">03. Launch &amp; Scale</button>
+        </div>
+
+        <div id="tab-panel" class="tab-panel">
+          <div class="tab-panel-text">
+            <h3 id="tab-title">Architecture &amp; Product Scoping</h3>
+            <p id="tab-desc">
+              We align on business goals, map user flows, and define a clear technical roadmap before writing a single line of production code.
+            </p>
+            <ul id="tab-list" class="check-list">
+              <li>Technical feasibility &amp; stack selection</li>
+              <li>Interactive wireframes &amp; UI system</li>
+              <li>Sprint plan with weekly deliverables</li>
+            </ul>
+          </div>
+          <div class="tab-panel-highlight">
+            <span class="highlight-label">Deliverable</span>
+            <strong id="tab-deliverable">Product Blueprint &amp; Interactive Prototype</strong>
+            <p id="tab-timeline">Typical duration: 1–2 weeks</p>
+          </div>
+        </div>
+
+        <div class="cards-grid features-grid">
           <article class="card">
-            <h3>1. Branch</h3>
-            <p>Each developer creates a separate branch for their feature or section.</p>
+            <div class="icon-box" aria-hidden="true">&#9889;</div>
+            <h3>Performance First</h3>
+            <p>Optimized bundles, semantic HTML, and fast APIs engineered for sub-second page loads.</p>
           </article>
           <article class="card">
-            <h3>2. Commit &amp; Push</h3>
-            <p>Work is committed locally and pushed to GitHub without affecting <code>main</code>.</p>
+            <div class="icon-box" aria-hidden="true">&#128274;</div>
+            <h3>Security &amp; Reliability</h3>
+            <p>Role-based access, automated testing, and CI/CD pipelines built into every release.</p>
           </article>
           <article class="card">
-            <h3>3. Pull &amp; Merge</h3>
-            <p>Changes are reviewed, pulled, and merged cleanly into <code>main</code>.</p>
+            <div class="icon-box" aria-hidden="true">&#129309;</div>
+            <h3>Transparent Collaboration</h3>
+            <p>Shared Git repositories, weekly demos, and clean documentation your internal team can own.</p>
           </article>
         </div>
       </div>
@@ -68,9 +172,47 @@
     <!-- SECTION: VIJAY -->
   </main>
 
+  <!-- Realistic Footer -->
   <footer class="footer">
-    <div class="container">
-      <p>&copy; 2026 Team Demo Project &mdash; Built for Git &amp; GitHub Training</p>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-mark" aria-hidden="true">N</span>
+          Nova<span>Craft</span>
+        </a>
+        <p>Designing and engineering dependable web applications for ambitious teams worldwide.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Case Studies</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Capabilities</h4>
+        <a href="#about">Product Strategy</a>
+        <a href="#about">Full-Stack Web</a>
+        <a href="#about">Cloud &amp; DevOps</a>
+        <a href="#about">UI/UX Systems</a>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Engineering Updates</h4>
+        <p>Monthly notes on web performance and architecture. No spam.</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="you@company.com" required />
+          <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+        </form>
+        <p id="newsletter-msg" class="newsletter-msg hidden"></p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 NovaCraft Studio. All rights reserved.</p>
+      <p>Built on the <code>main</code> branch &bull; Git Collaboration Demo</p>
     </div>
   </footer>
 
