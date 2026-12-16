@@ -91,3 +91,20 @@ if (newsletterForm && newsletterEmail && newsletterMsg) {
     newsletterEmail.value = "";
   });
 }
+
+// Project inquiry form feedback
+const quoteForm = document.getElementById("quote-form");
+const quoteName = document.getElementById("quote-name");
+const quoteScope = document.getElementById("quote-scope");
+const quoteStatus = document.getElementById("quote-status");
+
+if (quoteForm && quoteName && quoteScope && quoteStatus) {
+  quoteForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = quoteName.value.trim();
+    const scope = quoteScope.value;
+    quoteStatus.textContent = `Thanks, ${name}! Your ${scope} inquiry has been received. We'll reply within 1 business day.`;
+    quoteStatus.classList.remove("hidden");
+    quoteForm.reset();
+  });
+}

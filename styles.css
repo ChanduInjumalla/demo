@@ -644,3 +644,91 @@ body {
 /* BRANCH STYLES: BHASKAR */
 
 /* BRANCH STYLES: VIJAY */
+
+/* BRANCH STYLES: CHANDU (Testimonials & Quote Form) */
+.testimonials-grid {
+  margin-bottom: 2.5rem;
+}
+
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.quote {
+  color: var(--text) !important;
+  font-size: 1rem !important;
+  font-style: italic;
+}
+
+.author-meta strong {
+  display: block;
+  color: var(--accent);
+  font-size: 0.95rem;
+}
+
+.author-meta span {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.quote-box {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 2rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+  align-items: center;
+}
+
+.quote-copy h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.quote-copy p {
+  color: var(--muted);
+  margin-bottom: 1.25rem;
+}
+
+.quote-form {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.92rem;
+}
+
+.quote-form input:focus,
+.quote-form select:focus,
+.quote-form textarea:focus {
+  outline: 2px solid rgba(56, 189, 248, 0.4);
+  border-color: var(--accent);
+}
+
+@media (max-width: 860px) {
+  .quote-box,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
