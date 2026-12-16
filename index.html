@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team Demo Website | Git Workflow</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo">Team<span>Demo</span></a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#overview">Overview</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- MAIN SECTION (Built on main branch) -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <span class="badge">Git Collaboration Demo</span>
+        <h1>Building Together with Git &amp; GitHub</h1>
+        <p>
+          This is our main website foundation. Each teammate works on their own
+          branch and contributes a dedicated section to bring the site together.
+        </p>
+        <div class="hero-actions">
+          <a href="#overview" class="btn btn-primary">Explore Main Section</a>
+          <button id="branch-info-btn" class="btn btn-secondary">Show Git Tip</button>
+        </div>
+        <p id="git-tip" class="git-tip hidden"></p>
+      </div>
+    </section>
+
+    <section id="overview" class="section overview-section">
+      <div class="container">
+        <h2>Main Section: How Our Workflow Works</h2>
+        <p class="section-subtitle">
+          Core layout and navigation live on the <code>main</code> branch.
+        </p>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>1. Branch</h3>
+            <p>Each developer creates a separate branch for their feature or section.</p>
+          </article>
+          <article class="card">
+            <h3>2. Commit &amp; Push</h3>
+            <p>Work is committed locally and pushed to GitHub without affecting <code>main</code>.</p>
+          </article>
+          <article class="card">
+            <h3>3. Pull &amp; Merge</h3>
+            <p>Changes are reviewed, pulled, and merged cleanly into <code>main</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: SWAPNAKALA -->
+
+    <!-- SECTION: BHASKAR -->
+
+    <!-- SECTION: VIJAY -->
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Team Demo Project &mdash; Built for Git &amp; GitHub Training</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
